@@ -2,6 +2,10 @@
 
 # Laravel Rust SSO Client
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-sso-client?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-sso-client/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sso-client/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-sso-client/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-sso-client?style=flat-square)](LICENSE.md)
+
 SSO client for [Laravel for Rust](https://laravel.com/rust). It logs users in against an SSO server with the OAuth2 authorization code flow and PKCE, then verifies the access token in one of two ways:
 
 - **JWKS** (default): checks the RS256 signature locally against the server's JWKS.

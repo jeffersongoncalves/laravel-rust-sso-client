@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-sso-client"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 description = "SSO client for Laravel for Rust: OAuth2 authorization code + PKCE login against an SSO server, RS256/JWKS or signed userinfo verification, single logout"
@@ -12,12 +12,12 @@ keywords = ["laravel", "sso", "oauth2", "pkce", "jwt"]
 base64 = "0.23"
 hex = "0.4"
 hmac = "0.13.0"
-laravel-rust = { version = "0.1.4", default-features = false }
+laravel-rust = { version = "0.2.0", default-features = false }
 ring = "0.17"
 serde_json = "1"
 serde_urlencoded = "0.7"
 sha2 = "0.11.3"
 
 [dev-dependencies]
-laravel-rust = { version = "0.1.4", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

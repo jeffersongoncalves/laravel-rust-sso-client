@@ -21,7 +21,7 @@ Rust port of [jeffersongoncalves/laravel-sso-client](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-sso-client = { git = "https://github.com/jeffersongoncalves/laravel-rust-sso-client" }
+laravel-rust-sso-client = "0.2"
 ```
 
 Your app turns verified claims into its own user. Implement `SyncsSsoUsers` for that, then register the provider with your user type:

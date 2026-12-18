@@ -15,12 +15,12 @@ name = "laravel_rust_sso_client"
 base64 = "0.23"
 hex = "0.4"
 hmac = "0.13.0"
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 ring = "0.17"
 serde_json = "1"
 serde_urlencoded = "0.7"
 sha2 = "0.11.3"
 
 [dev-dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database-sqlite"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
